@@ -1,4 +1,3 @@
-# POSH App
 POSH App is a GUI for PowerShell scripts.
 
 ## Concept
