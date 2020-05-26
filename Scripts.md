@@ -51,8 +51,9 @@ Write-Output ($items | select -skip ($Page * $PageSize) -first $PageSize | %{
          Index = $_;
          Name = "Item $_"
     }
-)   
+})
 ```
+![image](https://user-images.githubusercontent.com/1011232/82883912-06fa8b00-9f7e-11ea-9057-fe94f3f37035.png)
 
 ### Detail
 
