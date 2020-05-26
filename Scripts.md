@@ -18,17 +18,35 @@ And, there script types has two properties for listing; `Display Name`, `Group`.
 
 ## Types
 ### List
-Rule1:  
-Page, PageSize parameters are required
+List type script forces the result display to be in table format.
 
-Rule2:  
-If you need total size, write out it first.
+The required parameters are `Page` and `PageSize`.  
+These are mandatory for the paging UI and binding. The other parameters can be added freely.
+
+To enforce the table format, Write-Output has a rule: If the first Write-Output is a number, the value is treated as the total number of items.
+
 ```pwsh
+param(
+  # Can add parameters freely.
+  [string]
+  $FreeParam1,
+
+  # Page parameter is required for pagination UI
+  [int]
+  $Page,
+
+  # PageSize parameter is required for pagination UI
+  [int]
+  $PageSize
+)
+
+$items = 1..100
+
 # First, write out total items count(optional)
-Write-Output 100
+Write-Output ($items | Measure-Object).Count
 
 # Next, write out items
-Write-Output ( 1..10 | %{
+Write-Output ($items | select -skip ($Page * $PageSize) -first $PageSize | %{
     [ordered]@{
          Index = $_;
          Name = "Item $_"
