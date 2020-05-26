@@ -23,25 +23,26 @@ This means that scripts can be delivered across each organizations.
 POSH App has PULL features but it's not implemented PUSH feature. Please use console or a Git client of your choice. 
 
 ```
-     PUSH       Git Repository        PULL
-    +----> (GitHub, Bitbucket, ...) +------+
-    |                                      |
-    |                                      |
-    |                                      v
-    |
-    |                          +--+       +--+       +--+
-    |                          |  |       |  |       |  |
-    +                        +------+   +------+   +------+
-                             |IT Pro|   |IT Pro|   |IT Pro|
-   +--+                      |      |   |      |   |      |
-   |  |                      +------+   +------+   +------+
- +------+
- |IT Pro|                          +--+          +--+
- |      |                          |  |          |  |
- +------+                        +------+      +------+
-                                 |IT Pro|      |IT Pro|
-                                 |      |      |      |
-                                 +------+      +------+
+    PUSH       Git Repository        PULL
+   +----> (GitHub, Bitbucket, ...) +------+
+   |                                      |
+   |                                      |
+   |                                      v
+   |
+   |                          +--+       +--+       +--+
+   |                          |  |       |  |       |  |
+   +                        +------+   +------+   +------+
+                            | Ops  |   | Ops  |   | Ops  |
+  +--+                      | User |   | User |   | User |
+  |  |                      +------+   +------+   +------+
++------+
+|IT Pro|                          +--+          +--+
+|      |                          |  |          |  |
++------+                        +------+      +------+
+                                | Ops  |      | Ops  |
+                                | User |      | User |
+                                +------+      +------+
+
 ```
 
 ## How to change Local repository to Remote repository
