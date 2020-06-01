@@ -13,8 +13,9 @@ So when you create it, you need to specify the URL of the Git repository of orig
 ## Local repository (git initialized)
 ![image](https://user-images.githubusercontent.com/1011232/82455867-6f64ea80-9aee-11ea-9802-1a3c14900e04.png)
 
-## Remote repository
+## Remote repository (= local repository (git initialized & has remote origin))
 ![image](https://user-images.githubusercontent.com/1011232/82455518-fa91b080-9aed-11ea-8ddf-5280011a96f6.png)
+Remote repository equals local repository which is initialized as git and has remote origin config.
 
 ## Delivery scripts via Remote repository
 IT Pros can delivery scripts to ops users via remote git repository.
