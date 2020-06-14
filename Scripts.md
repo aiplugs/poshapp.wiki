@@ -55,11 +55,52 @@ Write-Output ($items | select -skip ($Page * $PageSize) -first $PageSize | %{
 ```
 ![image](https://user-images.githubusercontent.com/1011232/82883912-06fa8b00-9f7e-11ea-9057-fe94f3f37035.png)
 
+### Singleton
+Singleton type script can display any type data, string, number, object, and object array.
+
+It has no required parameters.
+
+To display object array as table format, Use `-NoEnumerate` Parameter.
+
+```pwsh
+"Write String"
+"String"
+
+"Write Number"
+100
+
+"Write DateTime"
+Get-Date
+
+"Write Object"
+[ordered]@{
+    ORG = "aiplugs"
+    APP = "poshapp"
+}
+
+"Write Array as Object"
+1..3 | %{
+    [ordered]@{
+        Index = $_;
+        Name = "Item $_";
+    }
+}
+
+"Write Array as Table"
+Write-Output -NoEnumerate (1..3 | %{
+    [ordered]@{
+        Index = $_;
+        Name = "Item $_";
+    }
+})
+```
+
+![image](https://user-images.githubusercontent.com/1011232/84594150-36b8f680-ae8b-11ea-8813-b04891ef81c3.png)
+
+
 ### Detail
 
 InputObject
-
-### Singleton
 
 ### Action
 
