@@ -58,7 +58,7 @@ Write-Output ($items | select -skip ($Page * $PageSize) -first $PageSize | %{
 ### Singleton
 Singleton type script can display any type data, string, number, object, and object array.
 
-It has no required parameters.
+It has no required parameters. The other parameters can be added freely.
 
 To display object array as table format, Use `-NoEnumerate` Parameter.
 
@@ -99,8 +99,33 @@ Write-Output -NoEnumerate (1..3 | %{
 
 
 ### Detail
+Detail type script has same result format of Singleton type script.
 
-InputObject
+The required parameters are `InputObject`.  
+These are mandatory for the selected object on List. The other parameters can **not** be added freely.
+
+```pwsh
+param(
+	[Parameter(ValueFromPipeline=$true,Mandatory=$true)]
+	[PSObject]
+	$InputObject
+)
+
+$InputObject
+```
+
+The differences is that Detail type script can link to List type script.
+
+You can link the detail script to a list script on properties of the list script.
+
+![image](https://user-images.githubusercontent.com/1011232/84596505-2c9df480-ae99-11ea-9698-6ef3898b602d.png)
+
+![image](https://user-images.githubusercontent.com/1011232/84596547-5e16c000-ae99-11ea-961b-1ede3c29f1d2.png)
+
+After settings link, detail button are appear on table.
+
+![image](https://user-images.githubusercontent.com/1011232/84596612-b8178580-ae99-11ea-86cc-c0ad38a7f11d.png)
+
 
 ### Action
 
