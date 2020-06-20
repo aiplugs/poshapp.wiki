@@ -15,6 +15,12 @@
     - How to change Local repository to Remote repository
     - How to change Remote repository to Local repository
 1. [Scripts](./Scripts)
+    - Listed Scripts
+    - Types
+        + List
+        + Singleton
+        + Detail
+        + Action
 1. [Cmdlets](./Cmdlets)
     - Write-Output
     - Write-Host
