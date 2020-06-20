@@ -145,6 +145,7 @@ $file = "~/out.txt"
 $InputObject | Out-File $file
 
 if ($IsWindows) {
+	# Open the file in Notepad.
 	start $file
 }
 ```
