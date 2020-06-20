@@ -15,5 +15,9 @@ So can't we make something that satisfies both PowerShell lovers and general PC 
 
 The answer is here.
 
+## Demo
+
+[![DEMO](http://img.youtube.com/vi/GC7kRcXrPhE/0.jpg)](http://www.youtube.com/watch?v=GC7kRcXrPhE "DEMO")
+
 ## How to Install
 Please download latest binary for each environment at [Release page](https://github.com/aiplugs/poshapp/releases/latest).
