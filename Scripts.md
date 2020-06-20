@@ -101,11 +101,12 @@ Write-Output -NoEnumerate (1..3 | %{
 ### Detail
 Detail type script has same result format of Singleton type script.
 
-The required parameters are `InputObject`.  
+Detail type script need to declare `ValueFromPipeline` parameter.
 These are mandatory for the selected object on List. The other parameters can **not** be added freely.
 
 ```pwsh
 param(
+	# ValueFromPipeline=$true param is required.
 	[Parameter(ValueFromPipeline=$true,Mandatory=$true)]
 	[PSObject]
 	$InputObject
@@ -131,10 +132,12 @@ After settings link, detail button are appear on table.
 
 Action type script has no result view.
 
-The required parameters are `InputObject` type of array.  
+Action type script need to declare `ValueFromPipeline` parameter.   
+And the parameter has to be a type of array.
 
 ```pwsh
 param(
+	# ValueFromPipeline=$true param is required.
 	[Parameter(ValueFromPipeline=$true)]
 	[PSObject[]]
 	$InputObject
