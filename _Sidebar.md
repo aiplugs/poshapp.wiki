@@ -1,5 +1,7 @@
 1. [Home](./Home)
-1. [Install](https://github.com/aiplugs/poshapp/wiki#how-to-install)
+    - Concept
+    - Demo Movie
+    - How to Install
 1. [Views](./Views)
 1. [Hello, World!](./Hello,-World!)
 1. [Repositories](./Repositories)
