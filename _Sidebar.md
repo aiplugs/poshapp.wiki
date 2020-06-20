@@ -4,3 +4,4 @@
 1. [Hello, World!](./Hello,-World!)
 1. [Repositories](./Repositories)
 1. [Scripts](./Scripts)
+1. [Cmdlets](./Cmdlets)
