@@ -5,5 +5,11 @@
 1. [Views](./Views)
 1. [Hello, World!](./Hello,-World!)
 1. [Repositories](./Repositories)
+    - Local repository (not git initialized)
+    - Local repository (git initialized)
+    - Remote repository
+    - Delivery scripts via Remote repository
+    - How to change Local repository to Remote repository
+    - How to change Remote repository to Local repository
 1. [Scripts](./Scripts)
 1. [Cmdlets](./Cmdlets)
