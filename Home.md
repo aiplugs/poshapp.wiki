@@ -17,7 +17,7 @@ The answer is here.
 
 ## Demo Movie
 
-<iframe width="815" height="611" src="https://www.youtube.com/embed/GC7kRcXrPhE" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+![Demo Movie](https://www.youtube.com/embed/GC7kRcXrPhE)
 
 ## How to Install
 Please download latest binary for each environment at [Release page](https://github.com/aiplugs/poshapp/releases/latest).
