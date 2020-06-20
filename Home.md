@@ -15,7 +15,7 @@ So can't we make something that satisfies both PowerShell lovers and general PC 
 
 The answer is here.
 
-## Demo
+## Demo Movie
 
 [![DEMO](http://img.youtube.com/vi/GC7kRcXrPhE/0.jpg)](http://www.youtube.com/watch?v=GC7kRcXrPhE "DEMO")
 
