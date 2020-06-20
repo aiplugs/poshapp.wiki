@@ -4,6 +4,9 @@
     - How to Install
 1. [Views](./Views)
 1. [Hello, World!](./Hello,-World!)
+    - Create new repository
+    - Create new script
+    - Execute the script
 1. [Repositories](./Repositories)
     - Local repository (not git initialized)
     - Local repository (git initialized)
@@ -13,3 +16,8 @@
     - How to change Remote repository to Local repository
 1. [Scripts](./Scripts)
 1. [Cmdlets](./Cmdlets)
+    - Write-Output
+    - Write-Host
+    - Write-Error
+    - Write-Warning
+    - Write-Progress
