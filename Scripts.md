@@ -152,4 +152,5 @@ if ($IsWindows) {
 You can link the action script to a other type script on properties.
 
 ![image](https://user-images.githubusercontent.com/1011232/85202911-e2a78980-b344-11ea-991a-6364ae2f4ba3.png)
+
 ![image](https://user-images.githubusercontent.com/1011232/85203068-fc959c00-b345-11ea-80c3-f16c738edbba.png)
