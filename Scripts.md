@@ -1,4 +1,4 @@
-[wip]
+POSH App has four script types.
 
 | Type      | Listed | Description                   |
 |:----------|:------:|:------------------------------|
