@@ -29,4 +29,4 @@
     - [Write-Progress](./Cmdlets#write-progress)
 1. [Self Host Web](./Self-Host-Web)
     - [How to Intall](./Self-Host-Web#how-to-install)
-    - [How to block anonymous user](./Self-Host-Web#how-to-block-anonymous-user)
+    - [How to Block Anonymous Users](./Self-Host-Web#how-to-block-anonymous-users)
