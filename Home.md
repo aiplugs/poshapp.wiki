@@ -21,3 +21,8 @@ The answer is here.
 
 ## How to Install
 Please download latest binary for each environment at [Release page](https://github.com/aiplugs/poshapp/releases/latest).
+
+POSH App has two types.
+
+- Desktop Application - Windows, macOS
+- Self Host Web (Docker)
