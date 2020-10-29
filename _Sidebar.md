@@ -27,3 +27,6 @@
     - [Write-Error](./Cmdlets#write-error)
     - [Write-Warning](./Cmdlets#write-warning)
     - [Write-Progress](./Cmdlets#write-progress)
+1. [Self Host Web](./Self-Host-Web)
+    - [How to Intall](./Self-Host-Web#how-to-install)
+    - [How to block anonymous user](./Self-Host-Web#how-to-block-anonymous-user)
