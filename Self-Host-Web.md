@@ -6,7 +6,12 @@ It is a docker container image and it is distribute on [GitHub Container Registr
 
 We recommend to use Azure (Microsoft Public Cloud).
 
+Latest  
 [![Deploy to Azure](https://aka.ms/deploytoazurebutton)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2Faiplugs%2Fposhapp%2Fmaster%2Fazuredeploy.json)
+
+Beta  
+[![Deploy to Azure](https://aka.ms/deploytoazurebutton)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2Faiplugs%2Fposhapp%2Fmaster%2Fazuredeploy-beta.json)
+
 
 ## How to Block Anonymous Users
 
