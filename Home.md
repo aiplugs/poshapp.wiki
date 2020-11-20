@@ -25,4 +25,4 @@ Please download latest binary for each environment at [Release page](https://git
 POSH App has two types.
 
 - Desktop Application - Windows, macOS
-- Self Host Web (Docker)
+- [Self Host Web (Docker)](./self-host-web)
