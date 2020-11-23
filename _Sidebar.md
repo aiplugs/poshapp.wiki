@@ -7,6 +7,7 @@
     - [Create new repository](./Hello,-World!#1-create-new-repository)
     - [Create new script](./Hello,-World!#2-create-new-script)
     - [Execute the script](./Hello,-World!#3-execute-the-script)
+1. [Run Samples](./Run-Samples)
 1. [Repositories](./Repositories)
     - [Local repository (not git initialized)](./Repositories#local-repository-not-git-initialized)
     - [Local repository (git initialized)](./Repositories#local-repository-git-initialized)
