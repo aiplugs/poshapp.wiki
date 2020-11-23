@@ -41,3 +41,6 @@
 3. Input `Message` parameter
 4. Run
 5. Congratulations. The result is on main panel.
+
+---
+Next [Run Samples](./Run-Samples)
