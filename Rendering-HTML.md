@@ -7,7 +7,7 @@ Detail script and Singleton script can render HTML.
 "@
 ```
 
-Prefix `<!-- poshapp:widthxheight -->` is needed for redendering HTML.
+Prefix `<!-- poshapp:widthxheight -->` comment is needed for redendering HTML.
 
 `width` and `height` allow digit for pixel or `%`.
 
