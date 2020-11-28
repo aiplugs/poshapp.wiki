@@ -2,7 +2,7 @@ Detail script and Singleton script can render HTML.
 
 ```pwsh
 @"
-<!-- poshapp:100%x100 -->
+<!-- poshapp:100%x86 -->
 <h1>Hello, HTML</h1>
 "@
 ```
